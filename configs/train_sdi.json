@@ -1,0 +1,19 @@
+{
+  "pretrained_model_path": "checkpoints/backbone_transformer.pth",
+  "train_list": "splits/features/train_paths.txt",
+  "val_list": "splits/features/val_paths.txt",
+  "save_path": "checkpoints/sdi",
+  "batch_size": 1,
+  "epochs": 100,
+  "lr": 0.001,
+  "window_size": 15,
+  "stride": 1,
+  "seed": 42,
+  "hidden_dim": 512,
+  "n_heads": 8,
+  "num_layers": 3,
+  "dropout": 0.1,
+  "early_stop_patience": 5,
+  "num_classes": 5,
+  "num_classes1": 1
+}

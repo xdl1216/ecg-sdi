@@ -1,0 +1,13 @@
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.7
+seaborn==0.13.2
+torch==2.5.1
+tqdm==4.67.1
+antropy==0.1.9
+lifelines==0.30.0
+xmltodict==0.14.2
+PyWavelets==1.8.0
+mne==1.10.2

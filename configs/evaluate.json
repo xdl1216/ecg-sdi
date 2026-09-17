@@ -1,0 +1,14 @@
+{
+  "checkpoint": "checkpoints/sdi/best.pth",
+  "test_list": "splits/features/test_paths.txt",
+  "window_size": 15,
+  "hidden_dim": 512,
+  "n_heads": 8,
+  "num_layers": 3,
+  "dropout": 0.1,
+  "num_classes": 5,
+  "device": "cuda",
+  "out_dir": "outputs/predictions",
+  "smooth_win": 5,
+  "n_workers": 2
+}

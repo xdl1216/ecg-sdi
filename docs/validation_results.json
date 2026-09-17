@@ -1,0 +1,43 @@
+{
+  "model_pipeline": {
+    "data": "synthetic only",
+    "device": "cpu",
+    "checks": [
+      "signal preprocessing and 39 handcrafted features",
+      "CNN optimizer step and checkpoint save",
+      "CNN checkpoint reload and 1152-dimensional feature extraction",
+      "staging Transformer optimizer step and checkpoint save",
+      "SDI head training and validation with frozen backbone",
+      "SDI checkpoint reload, inference, metrics, and six aligned epochs",
+      "nine SDI biomarkers including entropy and DFA",
+      "whole-night trajectory figure"
+    ],
+    "status": "passed"
+  },
+  "downstream_analysis": {
+    "status": "passed",
+    "data": "synthetic only",
+    "bootstrap_repetitions": 10,
+    "figure_dpi": 80,
+    "checks": [
+      "three cohort loaders, GMM, effect sizes, adjusted ORs, bootstrap, forest plot",
+      "four survival endpoints, three Cox models each, KM curves and log-rank tests",
+      "XML boundary overlaps, original max-overlap behavior, explicit seven-epoch alignment",
+      "equal-width arousal bins, confidence intervals, regression and plot"
+    ]
+  },
+  "interfaces": {
+    "status": "passed",
+    "data": "synthetic only",
+    "checks": [
+      "repeatable participant splits; paired visits together; CFS held out",
+      "frequency CLI preserves source arrays and writes the required shape",
+      "within-stage waveform alignment and figure; four-cohort stage distributions"
+    ]
+  },
+  "source_integrity": {
+    "original_files_unchanged": 27022,
+    "python_notebook_content_hashes_matched": 51,
+    "copied_modules_with_preserved_function_structure": 27
+  }
+}
